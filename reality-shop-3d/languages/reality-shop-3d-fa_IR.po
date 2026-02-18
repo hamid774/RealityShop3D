@@ -1,0 +1,65 @@
+msgid "Select a GLB file, add a name, and save it:"
+msgstr "یک فایل glb را انتخاب کنید و یک اسم اضافه کنید و سپس ان را ذخیره کنید :"
+
+msgid "Select GLB File:"
+msgstr "انتخاب فایل glb :"
+
+msgid "Select File"
+msgstr "انتخاب فایل"
+
+msgid "File URL will appear here"
+msgstr "URL فایل در اینجا ظاهر می شود"
+
+msgid "Enter a name for the file:"
+msgstr "انتخاب یک نام برای فایل :"
+
+msgid "Enter name"
+msgstr "انتخاب نام"
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Saved Files"
+msgstr "فایل های ذخیره شده"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "File URL"
+msgstr "ادرس فایل"
+
+msgid "Shortcode"
+msgstr "شناسه"
+
+msgid "Action"
+msgstr "اقدام"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Reality Shop 3D Shortcode"
+msgstr "شناسه فایل glb"
+
+msgid "Enter the shortcode for the GLB file you want to associate with this product."
+msgstr "شناسه فایلی GLBرا که می خواهید با این محصول مرتبط کنید وارد کنید."
+
+msgid "Enter GLB Shortcode:"
+msgstr "شناسه فایل glb را وارد کنید:"
+
+msgid "Reality Shop 3D"
+msgstr "نمایش 3 بعدی محصول"
+
+msgid "Copy Shortcode"
+msgstr "کپی کردن شناسه"
+
+msgid "No files saved yet."
+msgstr "هیچ فایلی ذخیره نشده است."
+
+msgid "File, name, and shortcode saved successfully."
+msgstr "فایل با موفقیت ذخیره شد"
+
+msgid "File deleted successfully."
+msgstr "فایل با موفقیت حذف شد."
+
+msgid "Reality Shop 3D requires both WooCommerce and Elementor Pro to be installed and activated."
+msgstr "Reality Shop 3D نیاز به نصب و فعال سازی هر دو WooCommerce و Elementor Pro دارد."

@@ -1,0 +1,124 @@
+.reality-shop-3d-container {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reality-shop-title {
+    color: #0073aa;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.glb-viewer-container {
+    position: relative;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f9f9f9;
+}
+
+
+.reality-shop-description {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.reality-shop-form {
+    margin-bottom: 30px;
+}
+
+.reality-shop-label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+.reality-shop-input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.reality-shop-button {
+    margin-top: 10px;
+}
+
+.reality-shop-table {
+    margin-top: 20px;
+    border: 1px solid #ddd;
+}
+
+.reality-shop-delete-button {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.reality-shop-delete-button:hover {
+    background: #c82333;
+}
+
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 25px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 18px;
+    width: 18px;
+    left: 4px;
+    bottom: 3.5px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: #007bff;
+}
+
+input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+.switch-label {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+.title {
+    font-size: 14px;
+}
